@@ -135,20 +135,6 @@ def chat(request: ChatRequest):
 # ---------------------------------------------------------------
 # 6. Open the test page at http://127.0.0.1:8000
 # ---------------------------------------------------------------
-@app.get("/")
-import os
-
 if os.path.isdir("public"):
     app.mount("/", StaticFiles(directory="public", html=True), name="public")
-def home():
-    return FileResponse("public/index.html")
 
-
-@app.get("/styles.css")
-def styles():
-    return FileResponse("public/styles.css", media_type="text/css")
-
-
-@app.get("/app.js")
-def script():
-    return FileResponse("public/app.js", media_type="text/javascript")
