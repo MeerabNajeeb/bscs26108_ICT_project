@@ -1,3 +1,4 @@
+from fastapi.staticfiles import StaticFiles
 import os
 
 import requests
