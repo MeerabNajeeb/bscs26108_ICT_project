@@ -137,4 +137,3 @@ def chat(request: ChatRequest):
 # ---------------------------------------------------------------
 if os.path.isdir("public"):
     app.mount("/", StaticFiles(directory="public", html=True), name="public")
-
